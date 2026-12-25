@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static site: one self-contained HTML file, no framework or dependencies.
+# The file is not named index.html, so the build copies it to dist/index.html
+# to serve it at the site's root URL.
+[build]
+  command = "mkdir -p dist && cp 'index (1).html' dist/index.html"
+  publish = "dist"
